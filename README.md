@@ -1,194 +1,289 @@
-<h1 align="center">
-  <img style="vertical-align:middle" height="200"
-  src="https://raw.githubusercontent.com/vibrantlabsai/ragas/main/docs/_static/imgs/logo.png">
-</h1>
-<p align="center">
-  <i>Supercharge Your LLM Application Evaluations 🚀</i>
-</p>
+<div align="center">
 
-<p align="center">
-    <a href="https://github.com/vibrantlabsai/ragas/releases">
-        <img alt="Latest release" src="https://img.shields.io/github/release/vibrantlabsai/ragas.svg">
-    </a>
-    <a href="https://www.python.org/">
-        <img alt="Made with Python" src="https://img.shields.io/badge/Made%20with-Python-1f425f.svg?color=purple">
-    </a>
-    <a href="https://github.com/vibrantlabsai/ragas/blob/master/LICENSE">
-        <img alt="License Apache-2.0" src="https://img.shields.io/github/license/vibrantlabsai/ragas.svg?color=green">
-    </a>
-    <a href="https://pypi.org/project/ragas/">
-        <img alt="Ragas Downloads per month" src="https://static.pepy.tech/badge/ragas/month">
-    </a>
-    <a href="https://discord.gg/5djav8GGNZ">
-        <img alt="Join Ragas community on Discord" src="https://img.shields.io/discord/1119637219561451644">
-    </a>
-    <a target="_blank" href="https://deepwiki.com/vibrantlabsai/ragas">
-      <img 
-        src="https://devin.ai/assets/deepwiki-badge.png" 
-        alt="Ask DeepWiki.com" 
-        height="20" 
-      />
-    </a>
-</p>
+# 🚀 RAGAS — LLM Evaluation & Testing Framework
 
-<h4 align="center">
-    <p>
-        <a href="https://docs.ragas.io/">Documentation</a> |
-        <a href="#fire-quickstart">Quick start</a> |
-        <a href="https://discord.gg/5djav8GGNZ">Join Discord</a> |
-        <a href="https://blog.ragas.io/">Blog</a> |
-        <a href="https://newsletter.ragas.io/">NewsLetter</a> |
-        <a href="https://www.ragas.io/careers">Careers</a>
-    <p>
-</h4>
+### Advanced Evaluation Framework for RAG Pipelines, AI Agents & LLM Applications
 
-Objective metrics, intelligent test generation, and data-driven insights for LLM apps
+Build reliable, scalable, and production-ready evaluation workflows for modern AI systems.
 
-Ragas is your ultimate toolkit for evaluating and optimizing Large Language Model (LLM) applications. Say goodbye to time-consuming, subjective assessments and hello to data-driven, efficient evaluation workflows.
-Don't have a test dataset ready? We also do production-aligned test set generation.
+---
 
-## Key Features
+<img src="https://raw.githubusercontent.com/vibrantlabsai/ragas/main/docs/_static/imgs/logo.png" height="180">
 
-- 🎯 Objective Metrics: Evaluate your LLM applications with precision using both LLM-based and traditional metrics.
-- 🧪 Test Data Generation: Automatically create comprehensive test datasets covering a wide range of scenarios.
-- 🔗 Seamless Integrations: Works flawlessly with popular LLM frameworks like LangChain and major observability tools.
-- 📊 Build feedback loops: Leverage production data to continually improve your LLM applications.
+---
 
-## :shield: Installation
+[![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge\&logo=python)]()
+[![LLM Evaluation](https://img.shields.io/badge/LLM-Evaluation-orange?style=for-the-badge)]()
+[![RAG](https://img.shields.io/badge/RAG-Pipeline-green?style=for-the-badge)]()
+[![License](https://img.shields.io/badge/License-Apache_2.0-black?style=for-the-badge)]()
 
-Pypi:
+</div>
 
-```bash
+---
+
+# 📌 Overview
+
+RAGAS is a powerful evaluation framework designed for assessing and improving Retrieval-Augmented Generation (RAG) systems, AI agents, and Large Language Model (LLM) applications.
+
+The framework provides objective metrics, automated test generation, and production-ready evaluation pipelines that help developers measure response quality, retrieval effectiveness, hallucination rates, and overall system reliability.
+
+With support for modern AI ecosystems and observability workflows, RAGAS enables scalable evaluation and continuous optimization of AI-powered applications.
+
+---
+
+# ✨ Core Features
+
+* 📊 Objective LLM Evaluation Metrics
+* 🧠 RAG Pipeline Performance Analysis
+* 🧪 Automated Test Dataset Generation
+* 🔍 Hallucination & Retrieval Evaluation
+* ⚡ AI Application Benchmarking
+* 🔗 Integration with Modern LLM Frameworks
+* 📈 Production Feedback Loops
+* 🚀 Scalable AI Evaluation Pipelines
+* 🛠️ Custom Metric Development
+* 📚 Continuous AI System Optimization
+
+---
+
+# 🔥 Supported Evaluation Capabilities
+
+## 📄 RAG Evaluation
+
+* Context Relevancy
+* Retrieval Accuracy
+* Answer Faithfulness
+* Semantic Similarity
+* Hallucination Detection
+* Context Precision & Recall
+
+---
+
+## 🤖 AI Agent Evaluation
+
+* Task Completion
+* Goal Accuracy
+* Multi-Step Reasoning Evaluation
+* Response Quality Assessment
+* Workflow Evaluation
+
+---
+
+## 🧪 Testing & Benchmarking
+
+* Synthetic Test Generation
+* Prompt Evaluation
+* Multi-Model Comparison
+* Automated Regression Testing
+* Production Monitoring
+
+---
+
+# 🏗️ Tech Stack
+
+| Category                    | Technologies                  |
+| --------------------------- | ----------------------------- |
+| **Programming Language**    | Python                        |
+| **Framework**               | RAGAS                         |
+| **LLM Support**             | OpenAI, LangChain             |
+| **Evaluation Architecture** | LLM-as-a-Judge                |
+| **AI Workflow**             | RAG & Agent Evaluation        |
+| **Deployment**              | Local & Production Evaluation |
+
+---
+
+# 📂 Project Structure
+
+```bash id="shj5b3"
+ragas/
+│
+├── metrics/                # Evaluation metrics
+├── test_generation/        # Synthetic dataset generation
+├── integrations/           # Framework integrations
+├── evaluators/             # Evaluation pipelines
+├── datasets/               # Dataset management
+├── analytics/              # Usage analytics & insights
+├── examples/               # Example projects
+└── docs/                   # Documentation
+```
+
+---
+
+# ⚙️ Installation & Setup
+
+## 1️⃣ Clone the Repository
+
+```bash id="fwqtzx"
+git clone https://github.com/Sujald06/ragas.git
+cd ragas
+```
+
+---
+
+## 2️⃣ Create Virtual Environment
+
+```bash id="igw4ua"
+python -m venv venv
+```
+
+### Windows
+
+```bash id="jbf9wg"
+venv\Scripts\activate
+```
+
+### macOS / Linux
+
+```bash id="wbry2k"
+source venv/bin/activate
+```
+
+---
+
+## 3️⃣ Install Dependencies
+
+```bash id="cb5y8q"
 pip install ragas
 ```
 
-Alternatively, from source:
+---
 
-```bash
-pip install git+https://github.com/vibrantlabsai/ragas
-```
+# 🚀 Quick Start
 
-## :fire: Quickstart
+## Create a New Evaluation Project
 
-### Clone a Complete Example Project
-
-The fastest way to get started is to use the `ragas quickstart` command:
-
-```bash
-# List available templates
-ragas quickstart
-
-# Create a RAG evaluation project
+```bash id="pd8mzt"
 ragas quickstart rag_eval
-
-# Specify where you want to create it.
-ragas quickstart rag_eval -o ./my-project
 ```
 
-Available templates:
-- `rag_eval` - Evaluate RAG systems
+---
 
-Coming Soon:
-- `agent_evals` - Evaluate AI agents
-- `benchmark_llm` - Benchmark and compare LLMs
-- `prompt_evals` - Evaluate prompt variations
-- `workflow_eval` - Evaluate complex workflows
+## Example — LLM Evaluation
 
-### Evaluate your LLM App
-
-`ragas` comes with pre-built metrics for common evaluation tasks. For example, Aspect Critique evaluates any aspect of your output using `DiscreteMetric`:
-
-```python
+```python id="s2zgh6"
 import asyncio
 from openai import AsyncOpenAI
 from ragas.metrics import DiscreteMetric
 from ragas.llms import llm_factory
 
-# Setup your LLM
 client = AsyncOpenAI()
 llm = llm_factory("gpt-4o", client=client)
 
-# Create a custom aspect evaluator
 metric = DiscreteMetric(
-    name="summary_accuracy",
-    allowed_values=["accurate", "inaccurate"],
-    prompt="""Evaluate if the summary is accurate and captures key information.
-
-Response: {response}
-
-Answer with only 'accurate' or 'inaccurate'."""
+    name="response_quality",
+    allowed_values=["good", "bad"],
+    prompt="""
+    Evaluate whether the response is accurate and contextually correct.
+    """
 )
 
-# Score your application's output
 async def main():
     score = await metric.ascore(
         llm=llm,
-        response="The summary of the text is..."
+        response="AI-generated response"
     )
-    print(f"Score: {score.value}")  # 'accurate' or 'inaccurate'
-    print(f"Reason: {score.reason}")
 
+    print(score.value)
+    print(score.reason)
 
-if __name__ == "__main__":
-    asyncio.run(main())
+asyncio.run(main())
 ```
 
-> **Note**: Make sure your `OPENAI_API_KEY` environment variable is set.
+---
 
-Find the complete [Quickstart Guide](https://docs.ragas.io/en/latest/getstarted/quickstart)
+# 🔍 Key Functionalities
 
-## Want help in improving your AI application using evals?
+* AI Response Evaluation
+* RAG Performance Analysis
+* LLM Benchmarking
+* Prompt Optimization
+* Automated Dataset Creation
+* Continuous AI Monitoring
+* Production Feedback Analysis
+* Evaluation Workflow Automation
 
-In the past 2 years, we have seen and helped improve many AI applications using evals. If you want help with improving and scaling up your AI application using evals.
+---
 
-🔗 Book a [slot](https://cal.com/team/vibrantlabs/app) or drop us a line: [founders@vibrantlabs.com](mailto:founders@vibrantlabs.com).
+# 🔗 Framework Integrations
 
-## 🫂 Community
+RAGAS integrates seamlessly with:
 
-If you want to get more involved with Ragas, check out our [discord server](https://discord.gg/5qGUJ6mh7C). It's a fun community where we geek out about LLM, Retrieval, Production issues, and more.
+* LangChain
+* OpenAI
+* LlamaIndex
+* Hugging Face
+* Custom AI Pipelines
+* Observability Platforms
 
-## Contributors
+---
 
-```yml
-+----------------------------------------------------------------------------+
-|     +----------------------------------------------------------------+     |
-|     | Developers: Those who built with `ragas`.                      |     |
-|     | (You have `import ragas` somewhere in your project)            |     |
-|     |     +----------------------------------------------------+     |     |
-|     |     | Contributors: Those who make `ragas` better.       |     |     |
-|     |     | (You make PR to this repo)                         |     |     |
-|     |     +----------------------------------------------------+     |     |
-|     +----------------------------------------------------------------+     |
-+----------------------------------------------------------------------------+
-```
+# 💡 Real-World Applications
 
-We welcome contributions from the community! Whether it's bug fixes, feature additions, or documentation improvements, your input is valuable.
+* RAG Pipeline Evaluation
+* Enterprise AI Monitoring
+* AI Agent Testing
+* Chatbot Quality Assessment
+* AI Product Benchmarking
+* Prompt Engineering Optimization
+* AI Safety & Reliability Testing
+
+---
+
+# 📈 Future Improvements
+
+* ✅ Agent Evaluation Frameworks
+* ✅ Workflow Benchmarking
+* ✅ Real-Time Monitoring Dashboards
+* ✅ Advanced Synthetic Dataset Generation
+* ✅ Multi-Agent Evaluation Pipelines
+* ✅ Enterprise Reporting & Analytics
+
+---
+
+# 👨‍💻 Maintained By
+
+## Sujal Deshmukh
+
+AI/ML Enthusiast focused on building scalable AI systems, evaluation pipelines, and intelligent automation platforms.
+
+### 🌐 Portfolio
+
+[Portfolio Website](https://sujaldeshmukh.vercel.app/?utm_source=chatgpt.com)
+
+### 🐙 GitHub
+
+[Sujald06 GitHub](https://github.com/Sujald06?utm_source=chatgpt.com)
+
+### 💼 LinkedIn
+
+[Sujal Deshmukh LinkedIn](https://www.linkedin.com/in/sujal-deshmukh-a93060349/?utm_source=chatgpt.com)
+
+### 📧 Email
+
+[sujaldeshmukhwork@gmail.com](mailto:sujaldeshmukhwork@gmail.com)
+
+---
+
+# 🤝 Contribution
+
+Contributions, feature requests, and improvements are welcome.
 
 1. Fork the repository
-2. Create your feature branch (git checkout -b feature/AmazingFeature)
-3. Commit your changes (git commit -m 'Add some AmazingFeature')
-4. Push to the branch (git push origin feature/AmazingFeature)
+2. Create a feature branch
+3. Commit your changes
+4. Push the branch
 5. Open a Pull Request
 
-## 🔍 Open Analytics
+---
 
-At Ragas, we believe in transparency. We collect minimal, anonymized usage data to improve our product and guide our development efforts.
+# ⭐ Support
 
-✅ No personal or company-identifying information
+If you found this project useful, consider giving it a ⭐ on GitHub.
 
-✅ Open-source data collection [code](./src/ragas/_analytics.py)
+---
 
-✅ Publicly available aggregated [data](https://github.com/vibrantlabsai/ragas/issues/49)
+# 📜 License
 
-To opt-out, set the `RAGAS_DO_NOT_TRACK` environment variable to `true`.
+This project is licensed under the Apache 2.0 License.
 
-### Cite Us
-
-```
-@misc{ragas2024,
-  author       = {VibrantLabs},
-  title        = {Ragas: Supercharge Your LLM Application Evaluations},
-  year         = {2024},
-  howpublished = {\url{https://github.com/vibrantlabsai/ragas}},
-}
-```
+---
